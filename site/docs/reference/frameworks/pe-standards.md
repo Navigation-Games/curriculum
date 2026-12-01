@@ -22,6 +22,10 @@ Grade spans: **PreK-2**, **3-5**, **6-8**, **9-12**
 
 Indicator codes use the format `[Standard].[GradeSpanEnd].[Indicator]`. For example, `1.5.1` means Standard 1, grades 3-5, indicator 1.
 
+:::note State standards
+Some states publish their own version of these standards with different indicator numbers. See [State PE Standards](../state-pe-standards) for Ohio.
+:::
+
 ## Why Orienteering Fits These Standards
 
 Orienteering is unusually well-aligned with the 2024 standards because it is built around **decision-making, not drills**. Students are not standing in line waiting for a turn. They are moving with purpose, reading a map, choosing a route, and getting immediate feedback on whether they found the right checkpoint.
