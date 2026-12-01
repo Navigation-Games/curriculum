@@ -18,28 +18,28 @@ In October 2025, Ohio adopted [Ohio's Learning Standards for Physical Education]
 
 ### What's different
 
-- **Benchmarks.** Ohio gives each standard two benchmarks (A and B) in each grade band. Ohio's benchmark assessments measure these, so we map our lessons to Ohio's benchmarks first, and add the performance indicators where one fits well.
-- **Indicator numbers don't match SHAPE's.** Ohio uses the same code format but numbers and words the indicators differently. For example, 2.5.5 is a problem-solving indicator in SHAPE America and a water and cycling safety indicator in Ohio. Use the Ohio codes below, not the SHAPE codes in our lessons, when you report to Ohio standards.
-- **K-5 indicators are by grade.** In K-2 and 3-5, Ohio has one indicator per grade (for example 3.K.6, 3.1.6, 3.2.6). The tables below give the grade 2 or grade 5 code; the same number at the earlier grades is the earlier step. Grades 6-8 and 9-12 use one code for the whole band, like SHAPE America.
+- **Benchmarks.** Ohio gives each standard two benchmarks (A and B) in each grade band.
+- **Indicator numbers don't match SHAPE's.** Ohio uses the same code format but numbers and phrases the indicators differently. For example, 2.5.5 is a problem-solving indicator in SHAPE America and a water and cycling safety indicator in Ohio. Use the Ohio codes below, not the SHAPE codes in our lessons, when you report to Ohio standards.
+- **K-5 indicators are by grade.** In K-2 and 3-5, Ohio has one indicator per grade (for example 3.K.6, 3.1.6, 3.2.6). The tables below give the grade 2 or grade 5 code for brevity. The other grades have related indicators; just change the middle number to the grade you're working with. Grades 6-8 and 9-12 use one code for the whole band, like SHAPE America.
 
 ### Grades K-2
 
-| Ohio standard and benchmark | Matching indicators | Lessons | How it shows up |
+| Ohio benchmark | Specific Indicators | K-2 Curriculum Lessons | Examples |
 |---|---|---|---|
 | 1A: Demonstrates locomotor and non-locomotor skills in a variety of ways | 1.2.1 | All | Running, skipping and galloping while changing pathway, direction and speed |
-| 1B: Demonstrates developing control of fundamental manipulative skills | (benchmark) | Lessons with a clue sheet or map | Carrying and checking a clue sheet or map while moving |
+| 1B: Demonstrates developing control of fundamental manipulative skills | Benchmark B | Lessons with a clue sheet or map | Carrying and checking a clue sheet or map while moving |
 | 2A: Understands and applies the knowledge of critical elements of fundamental motor skills and the principles of health-related fitness | 2.2.1, 2.2.2, 2.2.3 | 1, 2, 3, 5, 6 | Personal and general space; speed and distance; naming the ways we move |
 | 3A: Knows and follows procedures and safe practices | 3.2.1, 3.2.2 | 1 | Why the boundary and other safety rules matter; using equipment safely |
 | 3B: Engages in responsible behavior in physical activity settings | 3.2.5, 3.2.6, 3.2.7, 3.2.8 | 1 to 6 | Sharing space, responding to the teacher's signals, talking through problems |
 | 4A: Identifies health benefits as reasons to participate and value physical activity | 4.2.2 | 2 | Noticing that some tasks are harder than others |
-| 4B: Identifies personal benefits to participating in physical activity | (benchmark) | 4 | Recognizing what they're good at and what to practice |
+| 4B: Identifies personal benefits to participating in physical activity | Benchmark B | 4 | Recognizing what they're good at and what to practice |
 
 ### Grades 3-5
 
-| Ohio standard and benchmark | Matching indicators | Lessons | How it shows up |
+| Ohio benchmark | Specific Indicators | 3-5 Curriculum Lessons | Examples |
 |---|---|---|---|
-| 1A: Performs by combining locomotor and non-locomotor skills into movement patterns | (benchmark) | All | Running with quick changes of direction and speed, stopping at checkpoints, moving around obstacles and other students |
-| 1B: Applies the critical elements of fundamental manipulative skills in a variety of physical activities | (benchmark) | 2 to 6 | Holding, orienting and thumbing a map while moving; handling a clue sheet and punch card at each checkpoint |
+| 1A: Performs by combining locomotor and non-locomotor skills into movement patterns | Benchmark A | All | Running with quick changes of direction and speed, stopping at checkpoints, moving around obstacles and other students |
+| 1B: Applies the critical elements of fundamental manipulative skills in a variety of physical activities | Benchmark B | 2 to 6 | Holding, orienting and thumbing a map while moving; handling a clue sheet and punch card at each checkpoint |
 | 2A: Demonstrates and applies basic principles, tactics, and strategies in movement | 2.5.3 | 1, 3, 4, 5, 6 | Moving safely in a shared space; choosing a route and an order of checkpoints; working out with a partner where a checkpoint is |
 | 3A: Applies appropriate rules, procedures, etiquette, and safe practices | 3.5.1, 3.5.2, 3.5.3 | 1, 2, 3, 4, 5, 6 | Navigator and Checker roles; respectful group work; staying in bounds with limited reminders |
 | 3B: Applies problem solving strategies and fosters global awareness | 3.5.5 | All | Solving navigation problems alone, with a partner and in small groups |
@@ -50,10 +50,10 @@ In October 2025, Ohio adopted [Ohio's Learning Standards for Physical Education]
 
 Our Grades 6+ lessons map to Ohio's 6-8 band as follows. For high school, see the next section.
 
-| Ohio standard and benchmark | Matching indicators | Lessons | How it shows up |
+| Ohio benchmark | Specific Indicators | 6+ Curriculum Lessons | Examples |
 |---|---|---|---|
 | 1A: Demonstrates movement skills and patterns in a variety of individual performance activities and lifetime physical activities | 1.8.1 (names outdoor activities) | 1, 2, 5, 6 | Running on varied ground with changes of direction and speed |
-| 1B: Demonstrates critical elements of specialized manipulative skills in various settings | (benchmark) | All | Holding, orienting and thumbing a map while running |
+| 1B: Demonstrates critical elements of specialized manipulative skills in various settings | Benchmark B | All | Holding, orienting and thumbing a map while running |
 | 2A: Applies knowledge of tactical concepts and performance principles in game-like settings | 2.8.4 | All | Route choice and other navigation decisions |
 | 2B: Demonstrates knowledge by explaining critical elements and biomechanical principles of specialized skills | 2.8.18 | 2 | Safety protocols for outdoor activities |
 | 3A: Develops and applies rules, safe practices, procedures, and social skills | 3.8.1, 3.8.2 | 1, 3, 5, 6 | Following course rules; safe behavior in a spread-out activity |
@@ -63,7 +63,7 @@ Our Grades 6+ lessons map to Ohio's 6-8 band as follows. For high school, see th
 
 ### Grades 9-12
 
-Ohio's high school standards name orienteering. Our Grades 6+ lessons work for high school students, and these indicators fit them:
+Relevant high school indicators include:
 
 - **1.12.2** Demonstrates competent skills for performance in a variety of outdoor pursuits (the examples include orienteering)
 - **2.12.2** Identifies tactics and strategies used in outdoor pursuits
