@@ -412,6 +412,7 @@ Signing in is not enough: anyone with an email address can sign in. The course c
 
 - **`CourseAccess`** (columns `email`, `name`, `applicant_id`, `added`, `note`): one row per enrolled teacher. Only the `email` column matters to the code; the rest is for you. Add a teacher's row before you send them the link. Capitals and stray spaces don't matter. It must be the address they sign in with.
 - **`CourseSettings`** (columns `setting`, `value`): the row `units_open` is the highest unit number open to teachers. `2` means Units 1 and 2; change it to `3` to open Unit 3. It applies to everyone. A missing or non-numeric value means 2.
+  The rows `next_qa_when` (plain text, such as "Tuesday, December 8, 2026, 4:00 to 5:00 pm Eastern (2:00 to 3:00 pm Mountain)") and `next_qa_link` (the Google Meet link) set the next live Q&A. The tutor invites each teacher once per unit, asks whether the time works, and records the answer as a "Live Q&A:" line in the unit's block, so the Submissions tab shows who's coming and what times would work better. Leave `next_qa_when` empty when no Q&A is scheduled. After each Q&A, put in the next one.
 
 What the checks cover:
 

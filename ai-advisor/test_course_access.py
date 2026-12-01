@@ -231,3 +231,38 @@ def test_progress_person_is_empty_for_staff_not_on_the_list(client, monkeypatch)
     as_staff(monkeypatch)
     r = client.get("/tutor/progress", headers=headers("x@y.org"))
     assert r.get_json()["person"] == {}
+
+
+# --- the next live Q&A -------------------------------------------------------
+
+def test_next_live_qa_comes_from_course_settings(client, sheets):
+    sheets["settings"] = [
+        ["setting", "value"], ["units_open", "2"],
+        ["next_qa_when", "Tuesday, December 8, 4:00 to 5:00 pm Eastern"],
+        ["next_qa_link", "https://meet.google.com/abc-defg-hij"],
+    ]
+    qa = advisor.next_live_qa()
+    assert qa == {"when": "Tuesday, December 8, 4:00 to 5:00 pm Eastern", "link": "https://meet.google.com/abc-defg-hij"}
+    unit = next(iter(advisor.TRAINING_UNITS.values()))
+    prompt = advisor.tutor_system_prompt(unit, live_qa=qa)
+    assert "## The next live Q&A" in prompt
+    assert "https://meet.google.com/abc-defg-hij" in prompt
+
+
+def test_no_live_qa_when_none_is_set(client, sheets):
+    assert advisor.next_live_qa() == {}
+    unit = next(iter(advisor.TRAINING_UNITS.values()))
+    assert "## The next live Q&A" not in advisor.tutor_system_prompt(unit, live_qa=advisor.next_live_qa())
+
+
+def test_live_qa_reaches_the_tutor(client, sheets, monkeypatch):
+    sheets["settings"].append(["next_qa_when", "Tuesday, December 8"])
+    seen = {}
+
+    def fake_create(messages, system_prompt=None, max_tokens=None):
+        seen["system"] = system_prompt
+        return FakeApiResponse()
+
+    monkeypatch.setattr(advisor, "_create_message", fake_create)
+    assert ask(client, ENROLLED).status_code == 200
+    assert "When: Tuesday, December 8" in seen["system"]

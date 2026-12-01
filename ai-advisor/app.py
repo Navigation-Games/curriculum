@@ -690,7 +690,8 @@ def chat():
 #
 # Two tabs in the conversation log sheet, edited by hand by staff:
 #   CourseAccess:  email | name | applicant_id | added | note   (one row per enrolled teacher)
-#   CourseSettings: setting | value   (units_open = the highest unit number open, e.g. 2 = Units 1 and 2)
+#   CourseSettings: setting | value   (units_open = the highest unit number open, e.g. 2 = Units 1 and 2;
+#                   next_qa_when and next_qa_link = the next live Q&A, which the tutor invites teachers to)
 # Staff (a navigationgames.org Google sign-in) always get in, to every unit.
 # Everyone else must be on the list, and can only use units up to units_open.
 # The tabs are read every couple of minutes, so a change takes effect without a
@@ -711,6 +712,7 @@ COURSE_ACCESS_REQUIRED = os.environ.get("COURSE_ACCESS_REQUIRED", "").lower() ==
 
 _course_access_cache: dict = {
     "at": 0.0, "ok": False, "emails": set(), "units_open": COURSE_UNITS_OPEN_DEFAULT, "people": {},
+    "settings": {},
 }
 
 
@@ -722,10 +724,11 @@ def course_access_enforced() -> bool:
     return bool(SPREADSHEET_ID) or COURSE_ACCESS_REQUIRED
 
 
-def read_course_access() -> tuple[set[str], int, dict]:
+def read_course_access() -> tuple[set[str], int, dict, dict]:
     """
     Read the access list and the units_open setting from the log sheet (creating the tabs if missing).
     The third value maps each email to that teacher's name and applicant ID, for pre-filling forms.
+    The fourth is every CourseSettings row, as {setting (lowercase): value}.
     """
     spreadsheet = _open_spreadsheet()
     if spreadsheet is None:
@@ -742,14 +745,17 @@ def read_course_access() -> tuple[set[str], int, dict]:
         for row in access_rows[1:]
         if row and row[0].strip()
     }
+    settings = {
+        row[0].strip().lower(): row[1].strip()
+        for row in setting_rows[1:]
+        if len(row) >= 2 and row[0].strip()
+    }
     units_open = COURSE_UNITS_OPEN_DEFAULT
-    for row in setting_rows[1:]:
-        if len(row) >= 2 and row[0].strip().lower() == "units_open":
-            try:
-                units_open = int(row[1].strip())
-            except ValueError:
-                pass
-    return emails, units_open, people
+    try:
+        units_open = int(settings.get("units_open", ""))
+    except ValueError:
+        pass
+    return emails, units_open, people, settings
 
 
 def load_course_access() -> tuple[set[str], int]:
@@ -758,14 +764,14 @@ def load_course_access() -> tuple[set[str], int]:
     if cache["ok"] and time.time() - cache["at"] < COURSE_ACCESS_CACHE_SECONDS:
         return cache["emails"], cache["units_open"]
     try:
-        emails, units_open, people = read_course_access()
+        emails, units_open, people, settings = read_course_access()
     except Exception as e:
         if cache["ok"]:
             app.logger.warning(f"Could not refresh the course access list, using the last copy: {e}")
             return cache["emails"], cache["units_open"]
         app.logger.error(f"Could not read the course access list: {e}")
         raise CourseAccessUnavailable() from e
-    cache.update(at=time.time(), ok=True, emails=emails, units_open=units_open, people=people)
+    cache.update(at=time.time(), ok=True, emails=emails, units_open=units_open, people=people, settings=settings)
     return emails, units_open
 
 
@@ -781,6 +787,25 @@ def course_person(email: str) -> dict:
     except CourseAccessUnavailable:
         return {}
     return _course_access_cache.get("people", {}).get(email.strip().lower(), {})
+
+
+def next_live_qa() -> dict:
+    """
+    The next live Q&A for course teachers, from the CourseSettings tab:
+    {"when": "Tuesday, December 8, ...", "link": "https://meet.google.com/..."}.
+    {} if none is set (an empty next_qa_when) or the sheet can't be read.
+    """
+    if not course_access_enforced():
+        return {}
+    try:
+        load_course_access()
+    except CourseAccessUnavailable:
+        return {}
+    settings = _course_access_cache.get("settings", {})
+    when = settings.get("next_qa_when", "")
+    if not when:
+        return {}
+    return {"when": when, "link": settings.get("next_qa_link", "")}
 
 
 def course_unit_number(unit_slug: str) -> int | None:
@@ -878,7 +903,7 @@ TUTOR_PLAN_MAX_CHARS = 6000
 PLAN_UNIT = "unit-5"  # the unit whose deliverable is the teacher's unit plan
 
 
-def tutor_system_prompt(unit: dict, profile: str = "", plan: str = "") -> str:
+def tutor_system_prompt(unit: dict, profile: str = "", plan: str = "", live_qa: dict | None = None) -> str:
     """The tutor's system prompt: general instructions, this unit, the site map, then the style checklist."""
     parts = [
         TUTOR_PROMPT,
@@ -902,6 +927,14 @@ def tutor_system_prompt(unit: dict, profile: str = "", plan: str = "") -> str:
         )
     if SITE_MAP_PATH.exists():
         parts.append(SITE_MAP_PATH.read_text(encoding="utf-8"))
+    if live_qa and live_qa.get("when"):
+        # After the site map, so the long stable part of the prompt stays the same when the Q&A changes
+        parts.append(
+            "## The next live Q&A\n\n"
+            f"When: {live_qa['when']}\n"
+            f"Google Meet link: {live_qa.get('link') or '(not set yet)'}\n"
+            f"Today's date: {time.strftime('%A, %B %d, %Y')} (if the Q&A above is already past, don't mention it)"
+        )
     parts.append(TUTOR_STYLE)
     return "\n\n".join(parts)
 
@@ -982,7 +1015,7 @@ def tutor():
         user_info.update(name=user["name"], email=user["email"])
 
     try:
-        response = _create_message(messages, tutor_system_prompt(unit, profile, plan), TUTOR_MAX_TOKENS)
+        response = _create_message(messages, tutor_system_prompt(unit, profile, plan, next_live_qa()), TUTOR_MAX_TOKENS)
         assistant_message = remove_em_dashes(response.content[0].text)
         _log_exchange(conversation_id, messages, assistant_message, response, user_info)
         reply = {"conversation_id": conversation_id, "response": assistant_message}
