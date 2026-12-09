@@ -45,7 +45,7 @@ Kickstart Orienteering is Navigation Games' program for teachers and school lead
 | Map of your school, Navigation Games' share | $300 (Orienteering USA's YMP often pays about half the cost of a first map) |
 | Site visit | $1,000 |
 
-You only pay for what you need. If you want to print and laminate materials yourself, you won't need a kit. If you are teaching young children and won't need a map, you can leave that cost out. The site visit is optional.
+You only pay for what you need. If you want to print and laminate materials yourself, you won't need a kit. If you are teaching young children and won't need a map, you can leave that cost out. The site visit is optional, and only available if we have staff in your area.
 
 These four items are the basics for getting started. If you're applying for a grant, ask for a few extras too, such as color printing of your map, a large laminated map to teach from, and orienteering flags and punches. Our page on [applying for a grant](/kickstart-grant-application/#budget) lists them with typical costs.
 
