@@ -13,7 +13,7 @@ Kickstart Orienteering is Navigation Games' program for teachers and school lead
 
 ## What your school gets
 
-- **Online training.** Eight short, self-paced units. For each unit, you have some readings and sometimes videos. Then you complete assignments through an interactive conversation with our course tutor. With the tutor's help, you'll submit an assignment that Navigation Games staff read and respond to. The course may count toward professional development hours, if your district or managers allow it. Here's a [one-page course description](/pd-credit/) to give whoever approves your PD hours.
+- **Online training.** Eight short, self-paced units. Each unit has some reading, sometimes a video, and an assignment you work through in a conversation with our course tutor. You send the finished assignment to Navigation Games, and our staff read it and reply. The course may count toward professional development hours, if your district or managers allow it. Here's a [one-page course description](/pd-credit/) to give whoever approves your PD hours.
 - **Two consultations** with Navigation Games by video call: one to plan your unit before you teach, and one afterwards to look at how it went and plan next year.
 - **A Beginning Orienteering Instruction Kit**, with everything you need for the first lessons, which don't need a map.
 - **An orienteering map** of your school grounds or a nearby park, made through Orienteering USA's Youth Map Program (YMP), if you need one. The tutor helps you with the application to Orienteering USA.
@@ -47,9 +47,9 @@ Kickstart Orienteering is Navigation Games' program for teachers and school lead
 
 You only pay for what you need. If you want to print and laminate materials yourself, you won't need a kit. If you are teaching young children and won't need a map, you can leave that cost out. The site visit is optional.
 
-Kickstart covers what you need to start. If you're applying for a grant, it's worth asking for a few extras too, such as color printing of your map, a large laminated map to teach from, and orienteering flags and punches. Our page on [applying for a grant](/kickstart-grant-application/#budget) lists them with typical costs.
+These four items are the basics for getting started. If you're applying for a grant, ask for a few extras too, such as color printing of your map, a large laminated map to teach from, and orienteering flags and punches. Our page on [applying for a grant](/kickstart-grant-application/#budget) lists them with typical costs.
 
-There are several ways to pay for it, from your school's education foundation to your PD budget. See [Funding for Kickstart Orienteering](/kickstart-funding/). Navigation Games may have grant funding available for some schools.
+You might pay for it from your school's education foundation or your PD budget; see [Funding for Kickstart Orienteering](/kickstart-funding/). Navigation Games has grant funding for some schools, so please ask if cost is what's stopping you.
 
 ## Who we are
 
