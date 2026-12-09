@@ -47,12 +47,12 @@ Kickstart Orienteering is Navigation Games' program for teachers and school lead
 
 You only pay for what you need. If you want to print and laminate materials yourself, you won't need a kit. If you are teaching young children and won't need a map, you can leave that cost out. The site visit is optional, and only available if we have staff in your area.
 
-These four items are the basics for getting started. If you're applying for a grant, ask for a few extras too, such as color printing of your map, a large laminated map to teach from, and orienteering flags and punches. Our page on [applying for a grant](/kickstart-grant-application/#budget) lists them with typical costs.
+You might pay for it from your school's education foundation or your PD budget; see [Funding for Kickstart Orienteering](/kickstart-funding/). If you're applying for a grant, ask for a few extras too, such as color printing of your map, a large laminated map to teach from, and orienteering flags and punches. Our page on [applying for a grant](/kickstart-grant-application/#budget) lists them with typical costs.
 
-You might pay for it from your school's education foundation or your PD budget; see [Funding for Kickstart Orienteering](/kickstart-funding/). Navigation Games has grant funding for some schools, so please ask if cost is what's stopping you.
+Navigation Games has grant funding for some schools, so please ask if cost is what's stopping you.
 
 ## Who we are
 
-[Navigation Games](https://www.navigationgames.org/) is a nonprofit based in Cambridge, Massachusetts, with a goal of bringing orienteering to every child. Since 2015 we've run orienteering programs for schools, camps and youth organizations. Our curriculum was developed with dozens of educators and orienteering coaches, and tested with thousands of children in the Boston area.
+[Navigation Games](https://www.navigationgames.org/) is a nonprofit based in Cambridge, Massachusetts, with a goal of bringing orienteering to every child. Since 2015 we've run orienteering programs for schools, camps and youth organizations. Our curriculum was developed with dozens of educators and orienteering coaches, and has been used with thousands of children in the Boston area.
 
 **[Apply for Kickstart Orienteering](https://docs.google.com/forms/d/e/1FAIpQLSfsEDt3EpRNvK7MgOFHE-PENPIE7vbJFl2B6eF7yCfhp1Hcsg/viewform)**
