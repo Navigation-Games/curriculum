@@ -69,7 +69,7 @@ See the [Grade 3-5 curriculum](/lessons/school/grade-3-5/) for how this activity
 
 1. Place checkpoints (with animal pictures) at features that match the symbols in the answer key. For example, place one checkpoint on a fence, one by a tree, one near a bench
 2. Prepare a map key poster showing the symbols used at your site
-3. Prepare Symbol-O clue sheets: strips of symbols (no text) that students must match to features in order, similar to Animal-O clue sheets but with map symbols instead of animal pictures
+3. Prepare Symbol-O clue sheets: strips of symbols (no text) that students must match to features in order, similar to Animal-O clue sheets but with map symbols instead of animal pictures. The [clue sheet generator](https://cluesheets.navigationgames.org) has a built-in "NG symbol-O" picture set of schoolyard map symbols, so you can print Symbol-O clue sheets the same way as Animal-O ones
 4. Have an all-checkpoints map or answer key listing which animal is at which feature
 
 

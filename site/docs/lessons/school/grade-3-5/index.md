@@ -22,6 +22,8 @@ import LessonSummary from '@site/src/components/LessonSummary';
 | [5. **Visiting Checkpoints**](./lesson-5) | <LessonSummary lesson="grade-3-5/lesson-5" /> | <ActivityLink slug="map-walk">Map Walk</ActivityLink>, <ActivityLink slug="score-o">Score-O</ActivityLink> |
 | [6. **Orienteering Course**](./lesson-6) | <LessonSummary lesson="grade-3-5/lesson-6" /> | <ActivityLink slug="point-to-point">Point-to-Point</ActivityLink> |
 
+Lessons 2 to 4 use clue sheets and pattern maps from the [Navigation Games kit](/reference/equipment/kits). You can print more with the [clue sheet generator](https://cluesheets.navigationgames.org).
+
 These lessons cover entries 6-13 (Sequential Navigation through Map Symbols) of the [Navigation Games skill and concept sequence](https://curriculum.navigationgames.org/reference/frameworks/skill-concept-sequence/), with introduction to 14-22 (Colors, Navigation with Maps, and Score-O strategy). Communication and Individual Development are woven throughout.
 
 [**Indoor Orienteering**](./a-indoor-orienteering) is an alternative that uses a basketball court, covering lessons 3-6.

@@ -255,6 +255,8 @@ When you assign SI cards to students, you can see each student's results by name
 3. Click the green and white **+** next to the Codes box and choose the checkpoint codes for the course, in order.
 4. Test it by doing the course with an SI card and downloading it.
 
+The [clue sheet generator](https://cluesheets.navigationgames.org) can export a course definition file (IOF XML) that EasyGec can import, so the same course file works for Animal-O, Geometric-O and regular orienteering courses.
+
 ### Mass-start Score-O
 
 In a Score-O, students visit the checkpoints in any order. EasyGecNG can check whether they got them all and report how many they visited.
