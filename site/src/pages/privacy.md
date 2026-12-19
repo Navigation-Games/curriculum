@@ -13,7 +13,7 @@ Our [main privacy notice](https://www.navigationgames.org/privacy) covers our we
 
 ## Anyone who visits the site
 
-We count visits with Cloudflare Web Analytics: which pages are opened, roughly where from, and on what kind of device. It sets no cookies and does not follow you from site to site. Our hosting provider, GitHub Pages, keeps standard server logs, including IP addresses.
+We count visits with Cloudflare Web Analytics: which pages are opened, roughly where from, and on what kind of device. It sets no cookies and does not follow you from site to site. Our hosting provider, GitHub Pages, keeps standard server logs, including IP addresses. The advisor and the course tutor run on Google Cloud, which keeps request logs too: IP addresses, and the first 200 characters of each message you send.
 
 If you use the lesson planning advisor, we keep the conversation. If you answer "Was this page helpful?", we keep your rating and comment, and your name and email if you were signed in with Google. Please don't put students' names or other personal details in the advisor or in a comment.
 
@@ -30,7 +30,7 @@ If you use the lesson planning advisor, we keep the conversation. If you answer 
 
 **Where it is kept.** Your conversations, the work you send and the list of enrolled teachers are in Google Sheets in our Google account. Sign-in links and copies of what you send come from a Navigation Games Google Workspace address, and the course runs on Google Cloud. Your browser also keeps a copy of your sign-in and your conversations, in local storage, until you sign out or clear it.
 
-**Who can see it.** Navigation Games staff and the people reviewing the course for us. We do not share your work with your school, your district or anyone else unless you ask us to, for example so your district can approve PD hours.
+**Who can see it.** Navigation Games staff. While the course lasts, each cohort has a Google Group, and the people in your cohort are members of it. We do not share your work with your school, your district or anyone else unless you ask us to, for example so your district can approve PD hours.
 
 **Services that receive your text.**
 - **Anthropic.** The tutor is an AI model made by Anthropic. Each time you write to the tutor, we send the conversation so far, your Unit 1 profile and your Unit 5 plan to Anthropic, which sends back the reply. Anthropic's [privacy policy](https://www.anthropic.com/privacy) applies to what it receives.
@@ -38,7 +38,7 @@ If you use the lesson planning advisor, we keep the conversation. If you answer 
 - **Google.** Google handles sign-in, the sheets, email and the forms we link to. Some units give you a pre-filled link to a Google Form, such as the Orienteering USA Youth Mapping Program application or our surveys. You check the answers and submit the form yourself. Google's sign-in script loads from Google when you use Google sign-in.
 - **YouTube.** Some unit pages show YouTube videos. YouTube may set its own cookies when a video loads.
 
-We do not sell personal information and we do not use it for advertising or marketing.
+We do not sell your information, and we do not share it with other organizations beyond the services listed above that handle it for us. We may write to you ourselves about the course and our other programs.
 
 **Cookies.** We set none. Your sign-in lasts 30 days and is kept in your browser's local storage, not in a cookie. Analytics sets no cookies. YouTube and Google, above, may.
 

@@ -41,6 +41,10 @@ The course design is in the Google Doc "2026 Curriculum Training" (syllabi, unit
   - **Facebook groups, Slack or Discord.** Not recommended: school networks often block them, and some teachers won't use personal social media for work.
 
   Decide who would own it before starting. A community nobody posts in is worse than none.
+- **Check what Anthropic and ElevenLabs do with the data we send (Barb, December 2026).** Find the current terms for the API accounts: how long each keeps what we send, and whether either uses it to train models. The tutor sends full conversations, profiles and plans to Anthropic, and the tutor's reply text to ElevenLabs. Then update `site/src/pages/privacy.md` (the "Services that receive your text" list) to say what the terms are, and check that the cloned-voice consent is on file.
+- **Automated deletion of a teacher's data (December 2026).** Today a deletion request means someone removing rows by hand from the log sheet, CourseAccess, Submissions, PageFeedback and the Kickstart Tracker, and from the Cloud Run logs. Build one process that, given an email address, finds and removes that person's rows everywhere (and removes them from the cohort Google Group), and records that it was done. The privacy notice promises an answer within 30 days; this makes that quick and reliable.
+- **Check Cloudflare Web Analytics terms (December 2026).** The privacy notice says it sets no cookies and does not follow people from site to site, taken from our own README. Confirm that against Cloudflare's current documentation and fix the notice if it differs.
+- **Certificates and the privacy notice (December 2026).** Certificates are not built yet. When they are, add what we record about them (name, date, units completed) to `site/src/pages/privacy.md`. Anything else new the course collects needs the same: update the notice and its date before it goes live.
 - **Content the course needs** is listed under the Phase 1 table in the course design doc (training videos, model opening briefing, printables, map-reading and course design guides, PD credit request handout).
 
 ### Site navigation redesign
