@@ -35,3 +35,7 @@ The kit materials align directly with the first four activities in the [Grade 3-
 | Clothespin-O | K-2 Lesson 3 |
 
 For Score-O, Map Walk, and Point-to-Point (Lessons 4-6), you will need orienteering maps of your site. See [Maps](../maps) for how to get one.
+
+## Printing more clue sheets
+
+The [clue sheet generator](https://cluesheets.navigationgames.org) prints clue sheets for Navigation Games' standard 5- and 10-checkpoint courses, using the Navigation Games animals or your own ten pictures. Sign-in is for Navigation Games staff and partners; contact admin@navigationgames.org for access. The [guide to the courses](https://cluesheets.navigationgames.org/courses) is open to everyone and explains how the checkpoint codes are sequenced.

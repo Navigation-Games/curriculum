@@ -96,6 +96,7 @@ See the [Grade 3-5 curriculum](/lessons/school/grade-3-5/) for how this activity
 2. Place colored cones (red, blue, green, yellow) in the corners as landmarks. Exact distances do not need to be perfect as long as cones are in the correct positions relative to the colored landmarks
 3. Draw the arrangement on a whiteboard without indicating which animal is at each location
 4. Set geometric maps out where students can see them, ideally next to a self-serve station
+5. To print more clue sheets and Geometric-O pattern maps, use the [clue sheet generator](https://cluesheets.navigationgames.org). The maps use the same checkpoint codes, 31 to 40, as the clue sheets
 
 
 ## Steps
