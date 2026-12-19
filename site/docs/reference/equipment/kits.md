@@ -38,4 +38,4 @@ For Score-O, Map Walk, and Point-to-Point (Lessons 4-6), you will need orienteer
 
 ## Printing more clue sheets
 
-The [clue sheet generator](https://cluesheets.navigationgames.org) prints clue sheets for Navigation Games' standard 5- and 10-checkpoint courses, using the Navigation Games animals or your own ten pictures. Teacher accounts for the generator are still being set up, so if you cannot sign in, write to admin@navigationgames.org. The [guide to the courses](https://cluesheets.navigationgames.org/courses) is open to everyone and explains how the checkpoint codes are sequenced.
+The [clue sheet generator](https://cluesheets.navigationgames.org) prints clue sheets for Navigation Games' standard 5- and 10-checkpoint courses, using the Navigation Games animals or your own ten pictures. Teacher accounts for the cluesheet maker are still being set up, so if you cannot sign in, write to admin@navigationgames.org. The [guide to the courses](https://cluesheets.navigationgames.org/courses) is open to everyone and explains how the checkpoint codes are sequenced.
