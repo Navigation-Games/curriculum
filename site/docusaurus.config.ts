@@ -158,7 +158,7 @@ const config: Config = {
     footer: {
       style: 'dark',
       // Docusaurus renders this as HTML, so the link works
-      copyright: `<a href="https://www.navigationgames.org/">navigationgames.org</a> · <a href="/about/copyright/">Copyright © ${new Date().getFullYear()} Navigation Games</a>. Built with Docusaurus.`,
+      copyright: `<a href="https://www.navigationgames.org/">navigationgames.org</a> · <a href="/privacy/">Privacy</a> · <a href="/about/copyright/">Copyright © ${new Date().getFullYear()} Navigation Games</a>. Built with Docusaurus.`,
     },
     prism: {
       theme: prismThemes.github,
