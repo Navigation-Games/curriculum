@@ -142,6 +142,10 @@ Design decisions in `notes/site-navigation-redesign.md`. The hub is done. July 2
 
 - **Make the [OUSA skill levels table](/reference/frameworks/ousa-skill-levels/) more accurate.** Show plainly what we don't cover, what the camp progression covers but the school one doesn't, and why. Check skills such as orienting the map with a compass, the safety procedures, and judging how much of a leg is completed.
 
+### Old Google Site
+
+- **Workshops we've delivered (Barb).** Move this information off the old Google Site to a site that is easier to maintain.
+
 ### Build and tooling
 
 - **Test deployment for the advisor and course tutor.** Deploying with `gcloud` from a laptop sends whatever is in the folder to production, including another branch or uncommitted edits. Add a way to try changes first, such as a Cloud Run revision with no traffic (`--no-traffic --tag test`) or a second service, and a deploy script that stops unless the folder is on `main`, clean and up to date. A test copy should not write to the real conversation log or email real reviewers.

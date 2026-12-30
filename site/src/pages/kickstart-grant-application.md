@@ -28,9 +28,9 @@ Forms usually sort costs into categories. Here's how the costs usually fit. Leav
 
 | Item | Cost | Usual category |
 |---|---|---|
-| Online training, including two consultations with Navigation Games | $185 | Professional development |
+| Online training, including two consultations with Navigation Games | A $185 value; free in 2027 for school teachers and staff of ACA member camps | Professional development |
 | Beginning Orienteering Instruction Kit | $250 | Equipment |
-| Orienteering map of the school grounds (Navigation Games' share) | $300 | Fees or Other |
+| Orienteering map of the school grounds | Depends on the area to be mapped; ask us for an estimate | Fees or Other |
 
 **Additional options.** You might only apply once, so ask for what will make teaching easier, too. A site visit from Navigation Games staff means a day of teaching with you and your students. We offer it where we have staff or partners nearby, and we can travel farther if your school covers the cost.
 
@@ -42,7 +42,7 @@ Forms usually sort costs into categories. Here's how the costs usually fit. Leav
 | Site visit from Navigation Games | $1,000 | Fees |
 | Staff travel, for a school more than 200 miles from Boston | $500 to $2,000 | Fees or Other |
 
-The kit price may rise to $300 in 2027. Check [the Kickstart page](/kickstart/) for current prices.
+Check [the Kickstart page](/kickstart/) for current prices.
 
 ## Example questions and answers
 
@@ -50,7 +50,7 @@ The kit price may rise to $300 in 2027. Check [the Kickstart page](/kickstart/) 
 
 *A short paragraph, often shown to the whole committee.*
 
-> I'd like to bring orienteering to [school]. In orienteering, you use a map to find a series of checkpoints. Our [number] students in grades [grades] will play navigation games in PE, learn to read a map of our own school grounds, and spend more of their class time moving outdoors. Along the way they practice spatial thinking, decision-making and recovering from mistakes, skills that research links to later success in math and to confidence in unfamiliar places. The grant pays for training for me, a teaching kit, and an orienteering map of our school, through Navigation Games' Kickstart Orienteering program.
+> I'd like to bring orienteering to [school]. In orienteering, you use a map to find a series of checkpoints. Our [number] students in grades [grades] will play navigation games in PE, learn to read a map of our own school grounds, and spend more of their class time moving outdoors. Along the way they practice spatial thinking, decision-making and recovering from mistakes, skills that research links to later success in math and to confidence in unfamiliar places. The grant pays for a teaching kit and an orienteering map of our school, through Navigation Games' Kickstart Orienteering program.
 
 ### Why orienteering? What need does this project address?
 
