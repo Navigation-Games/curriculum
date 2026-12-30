@@ -130,6 +130,11 @@ Printed QR codes point to short forwarding addresses on this site, like `https:/
 | `/go/conference/` | https://www.navigationgames.org/ |
 | `/go/curriculum/` | https://curriculum.navigationgames.org/ |
 | `/go/aca-night/` | Info sheet for the Feb 18, 2027 night orienteering at Waterfront Park (Google Slides), printed on the ACA National Conference handout |
+| `/go/aca-page/` | https://www.acacamps.org/resources/navigation-games, printed in the Resources table of the ACA National Conference handout |
+| `/go/aca-blog/` | https://www.acacamps.org/blog/navigate-explore-empower-orienteering-camp, printed in the Resources table of the ACA National Conference handout |
+| `/go/aca-webinar/` | https://www.acacamps.org/events-education/online-learning/recorded-webinar/navigate-explore-empower-your-guide-orienteering-camp, printed in the Resources table of the ACA National Conference handout |
+| `/go/aca-training/` | https://www.navigationgames.org/educator-training, printed in the Resources table of the ACA National Conference handout |
+| `/go/aca-ousa/` | https://orienteeringusa.org/, printed in the Resources table of the ACA National Conference handout |
 
 To add a new one, copy an existing folder, change the destination, generate new QR images for the new address, and add a row to the table above. Don't rename or delete a folder once its QR code has been printed.
 
