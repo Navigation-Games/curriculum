@@ -21,6 +21,11 @@ const DIRS = {
 // Main
 // ===========================================================================
 
+// Windows checkouts have CRLF line endings, and the patterns below assume LF.
+function readText(filePath) {
+  return fs.readFileSync(filePath, 'utf8').replace(/\r\n/g, '\n');
+}
+
 function main() {
   const errors = [];
   const warnings = [];
@@ -85,7 +90,7 @@ function collectActivityMaterials(contentDir) {
 
   const files = fs.readdirSync(contentDir).filter(f => f.endsWith('.md'));
   for (const file of files) {
-    const raw = fs.readFileSync(path.join(contentDir, file), 'utf8');
+    const raw = readText(path.join(contentDir, file));
     const titleMatch = raw.match(/^# (.+)\n/);
     const fmMatch = raw.match(/---\n([\s\S]*?)\n---/);
     if (!titleMatch || !fmMatch) continue;
@@ -108,7 +113,7 @@ function collectActivitySummaries(contentDir) {
     const slug = path.basename(file, '.md');
     try {
       const { fm, sections } = parseContentFile(
-        fs.readFileSync(path.join(contentDir, file), 'utf8'), 'activity');
+        readText(path.join(contentDir, file)), 'activity');
       const firstPara = (sections.description || '')
         .split(/\n\s*\n/)[0]
         .replace(/\n/g, ' ')
@@ -249,7 +254,7 @@ function writeAdvisorTimingGuide() {
     const file = path.join(dir, `${name}.md`);
     if (!fs.existsSync(file)) continue;
     const pageUrl = name === 'index' ? baseUrl : `${baseUrl}${name}/`;
-    let body = fs.readFileSync(file, 'utf8')
+    let body = readText(file)
       .replace(/^---[\s\S]*?\n---\n/, '')           // frontmatter
       .replace(/^import .*$/gm, '')                  // MDX imports
       .replace(/^\s*!\[.*\]\(.*\)\s*$/gm, '')        // images
@@ -310,7 +315,7 @@ function writeAdvisorSiteMap() {
       if (!/\.mdx?$/.test(name)) continue;
       const rel = path.relative(docsRoot, full).replace(/\\/g, '/');
       if (rel.startsWith('editors/')) continue; // internal, not for the public
-      const entry = siteMapEntry(rel, fs.readFileSync(full, 'utf8'));
+      const entry = siteMapEntry(rel, readText(full));
       if (entry) entries.push(entry);
     }
   };
@@ -420,7 +425,7 @@ function cleanGeneratedFiles(outputDir) {
   if (!fs.existsSync(outputDir)) return;
   for (const file of fs.readdirSync(outputDir).filter(f => f.endsWith('.md'))) {
     const filePath = path.join(outputDir, file);
-    const content = fs.readFileSync(filePath, 'utf8');
+    const content = readText(filePath);
     if (content.includes('AUTO-GENERATED from content/')) {
       fs.unlinkSync(filePath);
     }
@@ -435,7 +440,7 @@ function buildDir(contentDir, outputDir, type, errors, warnings, activityMateria
 
   for (const file of files) {
     const slug = path.basename(file, '.md');
-    const raw = fs.readFileSync(path.join(contentDir, file), 'utf8');
+    const raw = readText(path.join(contentDir, file));
 
     try {
       const parsed = parseContentFile(raw, type);
