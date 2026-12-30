@@ -16,7 +16,7 @@ For where to find a grant, see [Funding for Kickstart Orienteering](/kickstart-f
 - **Talk to your principal first.** Many foundations send each application to the principal of every school it affects, and to the district's PD director if the budget includes professional development. They should hear about it from you first.
 - **Read what the foundation won't fund.** Common exclusions are substitute teachers, food, replacing old equipment, and anything bought before the grant money arrives. Orienteering is a new program, so the kit is new equipment, not a replacement.
 - **Ask your business office how to pay us.** Some districts can only pay approved vendors. Ask us for a quote and anything else they need.
-- **List other funding.** Many forms ask what other money is going into the project. Orienteering USA's Youth Map Program often pays about half the cost of a first map, so put that here.
+- **List other funding.** Many forms ask what other money is going into the project. Orienteering USA's [Youth Mapping Program](https://orienteeringusa.org/resources/ymp/) often pays about half the cost of a first map, so put that here.
 - **Check the timing.** Decisions often take a month or more, and the money can take a few more weeks to reach you. Most grants must be spent within a year. Maps can take several months, so apply for your map early.
 - **Expect follow-up questions.** Reviewers may ask, for example, whether other schools could share the equipment, or what it costs to keep going in later years. A quick answer helps.
 
@@ -74,7 +74,7 @@ Check [the Kickstart page](/kickstart/) for current prices.
 
 *Often with: how did you choose these items, and who will pay to replace supplies?*
 
-> The online training (eight short units with two consultations) prepares me to teach a unit of orienteering, using Navigation Games' lesson plans, which are written for PE classes and aligned with SHAPE America standards. The kit has everything for the first lessons, which don't need a map. The map is drawn to orienteering standards by a mapper, through Orienteering USA's Youth Map Program, which pays about half its cost. We'll print it in color, so students can tell the features apart, plus a large laminated poster-sized copy to teach from with the whole class, and use orienteering flags and punches to mark checkpoints on the school grounds. I chose this program because it gives me the training, equipment and map together, and because the lessons start in the schoolyard with no special space needed.
+> The online training (eight short units with two consultations) prepares me to teach a unit of orienteering, using Navigation Games' lesson plans, which are written for PE classes and aligned with SHAPE America standards. The kit has everything for the first lessons, which don't need a map. The map is drawn to orienteering standards by a mapper, through Orienteering USA's Youth Mapping Program, which pays about half its cost. We'll print it in color, so students can tell the features apart, plus a large laminated poster-sized copy to teach from with the whole class, and use orienteering flags and punches to mark checkpoints on the school grounds. I chose this program because it gives me the training, equipment and map together, and because the lessons start in the schoolyard with no special space needed.
 >
 > The kit, flags and punches are durable and will last for years. Printed maps are the only supply we'll need to replace.
 
@@ -92,7 +92,7 @@ Check [the Kickstart page](/kickstart/) for current prices.
 
 ### Who will be involved?
 
-> I'll teach the unit in my PE classes. [Principal's name] supports the project. [Other PE teachers or classroom teachers who may use the map or equipment.] Navigation Games, a nonprofit that has run orienteering programs for schools since 2015, provides the training and two consultations, and Orienteering USA's Youth Map Program arranges the map.
+> I'll teach the unit in my PE classes. [Principal's name] supports the project. [Other PE teachers or classroom teachers who may use the map or equipment.] Navigation Games, a nonprofit that has run orienteering programs for schools since 2015, provides the training and two consultations, and Orienteering USA's Youth Mapping Program arranges the map.
 
 ### Timeline
 

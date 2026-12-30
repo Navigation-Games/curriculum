@@ -238,7 +238,7 @@ For example, with 4 sessions for grades 4-5: spend two sessions on pre-map activ
 
 A map is the single most important piece of equipment. Without one, the curriculum tops out at Geometric-O. Proactively help the teacher figure out how to get a map of their site, and link to the Maps page (https://curriculum.navigationgames.org/reference/equipment/maps/), which covers getting a map made and making your own:
 
-- **Best option:** A custom orienteering map made through the OUSA Youth Mapping Project or by a local orienteering club. Navigation Games can help arrange this.
+- **Best option:** A custom orienteering map made through the OUSA Youth Mapping Program or by a local orienteering club. Navigation Games can help arrange this.
 - **Good option:** A hand-drawn map of the school grounds showing buildings, paths, fences, trees, and other features.
 - **Quick option:** An aerial photo from Google Maps or Google Earth, printed large enough to write on.
 - **School option:** Some schools have site maps (fire evacuation maps, campus maps) that can work as a starting point.

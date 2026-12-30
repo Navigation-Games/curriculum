@@ -96,7 +96,7 @@ A two-week program building from basic map navigation through compass work, rout
 
 ### Three first steps
 
-1. **Get a map of your property.** Any map works to start, even a rough sketch of the camp grounds. When you are ready for a real orienteering map, [Orienteering USA's Youth Mapping Program](https://orienteeringusa.org) connects organizations with professional cartographers, and Navigation Games can help. See [Maps](/reference/equipment/maps/).
+1. **Get a map of your property.** Any map works to start, even a rough sketch of the camp grounds. When you are ready for a real orienteering map, [Orienteering USA's Youth Mapping Program](https://orienteeringusa.org/resources/ymp/) connects organizations with professional cartographers, and Navigation Games can help. See [Maps](/reference/equipment/maps/).
 2. **Plan activities from existing lesson plans.** You do not have to build a program from scratch. The [Camp Intro](intro) and [Skill Development](full) curricula on this site provide lesson plans, progressions, and activity guides.
 3. **Find a champion and connect with the local orienteering community.** Pick a staff member to own the program, and have them attend a local club event before the summer. Doing orienteering yourself is the best way to understand how to teach it. Find the nearest club through the [OUSA club directory](https://orienteeringusa.org/events/clubs/). Local clubs are also a great source of volunteers, expertise, and borrowed equipment.
 

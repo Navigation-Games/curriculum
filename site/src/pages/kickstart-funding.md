@@ -29,9 +29,9 @@ Parent groups often pay for equipment and special programs, and orienteering is 
 - **Your PE department budget** may cover the kit and map as equipment.
 - **Title IV-A** (Student Support and Academic Enrichment) is federal money that districts can use for a well-rounded education and for safe and healthy students, which includes physical education and physical activity. Rules vary by state. Ask your district's Title IV-A coordinator whether orienteering fits their plan.
 
-## The map: Orienteering USA's Youth Map Program
+## The map: Orienteering USA's Youth Mapping Program
 
-[Orienteering USA's Youth Map Program](/reference/equipment/maps/) often pays for about half the cost of a first map of a school or park. Unit 1 of the training helps you apply.
+[Orienteering USA's Youth Mapping Program](/reference/equipment/maps/) often pays for about half the cost of a first map of a school or park. Unit 1 of the training helps you apply.
 
 ## Crowdfunding: DonorsChoose
 

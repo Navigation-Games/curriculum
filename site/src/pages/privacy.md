@@ -35,7 +35,7 @@ If you use the lesson planning advisor, we keep the conversation. If you answer 
 **Services that receive your text.**
 - **Anthropic.** The tutor is an AI model made by Anthropic. Each time you write to the tutor, we send the conversation so far, your Unit 1 profile and your Unit 5 plan to Anthropic, which sends back the reply. Anthropic's [privacy policy](https://www.anthropic.com/privacy) applies to what it receives.
 - **ElevenLabs.** If you press Listen, we send the tutor's reply, not anything you wrote, to ElevenLabs to be read aloud.
-- **Google.** Google handles sign-in, the sheets, email and the forms we link to. Some units give you a pre-filled link to a Google Form, such as the Orienteering USA Youth Mapping Program application or our surveys. You check the answers and submit the form yourself. Google's sign-in script loads from Google when you use Google sign-in.
+- **Google.** Google handles sign-in, the sheets, email and the forms we link to. Some units give you a pre-filled link to a Google Form, such as the Orienteering USA [Youth Mapping Program](https://orienteeringusa.org/resources/ymp/) application or our surveys. You check the answers and submit the form yourself. Google's sign-in script loads from Google when you use Google sign-in.
 - **YouTube.** Some unit pages show YouTube videos. YouTube may set its own cookies when a video loads.
 
 We do not sell your information, and we do not share it with other organizations beyond the services listed above that handle it for us. We may write to you ourselves about the course and our other programs.

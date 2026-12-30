@@ -11,9 +11,9 @@ You do not need a professional orienteering map to start teaching orienteering. 
 
 ## Getting a Map Made
 
-### OUSA Youth Mapping Project
+### OUSA Youth Mapping Program
 
-Orienteering USA runs the [Youth Mapping Project (YMP)](https://orienteeringusa.org/resources/ymp/), which connects schools and youth organizations with professional orienteering cartographers. OUSA grants can cover up to half the mapping cost. For ways to pay for the rest, see [Funding for Kickstart Orienteering](/kickstart-funding/).
+Orienteering USA runs the [Youth Mapping Program (YMP)](https://orienteeringusa.org/resources/ymp/), which connects schools and youth organizations with professional orienteering cartographers. OUSA grants can cover up to half the mapping cost. For ways to pay for the rest, see [Funding for Kickstart Orienteering](/kickstart-funding/).
 
 **How to apply:**
 

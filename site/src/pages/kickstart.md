@@ -16,13 +16,13 @@ Kickstart Orienteering is Navigation Games' program for educators at schools and
 - **Online training.** Eight short, self-paced units. Each unit has some reading, sometimes a video, and an assignment you work through in a conversation with our course tutor. You send the finished assignment to Navigation Games, and our staff read it and reply. The course may count toward professional development hours, if your district or employer allows it. Here's a [one-page course description](/pd-credit/) to give whoever approves your PD hours.
 - **Two consultations** with Navigation Games by video call: one to plan your unit before you teach, and one afterwards to look at how it went and plan next year.
 - **A Beginning Orienteering Instruction Kit**, with everything you need for the first lessons, which don't need a map.
-- **An orienteering map** of your school grounds, camp or a nearby park, if you need one, made through Orienteering USA's Youth Map Program (YMP). YMP is for US schools and youth-serving organizations. The tutor helps you with the application to Orienteering USA.
+- **An orienteering map** of your school grounds, camp or a nearby park, if you need one, made through Orienteering USA's [Youth Mapping Program (YMP)](https://orienteeringusa.org/resources/ymp/). YMP is for US schools and youth-serving organizations. The tutor helps you with the application to Orienteering USA.
 - **The [Navigation Games curriculum](/)**: lesson plans for every grade and for camps, and the lesson planning advisor.
 - **A site visit** from Navigation Games staff, where we have staff or partners nearby.
 
 ## What you commit to
 
-- Apply for a map through YMP, if you need one, and help the mapper check the draft (up to 3 hours)
+- Apply for a map through [YMP](https://orienteeringusa.org/resources/ymp/), if you need one, and help the mapper check the draft (up to 3 hours)
 - Complete the online training and the planning survey
 - Teach orienteering to your students or campers
 - Complete a short survey after you teach
