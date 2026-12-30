@@ -57,7 +57,7 @@ Adds energy and competition to symbol learning while building teamwork and commu
 
 ## Setup
 
-1. Print or prepare two sets of symbol cards and two sets of matching text cards. Each symbol card shows one map symbol; each text card names the feature (e.g., "fence," "path," "building")
+1. Print the [Symbol Relay cards](pathname:///downloads/symbol-relay-cards.pdf) (one picture page and one name page for each team), or make your own. Each symbol card shows one map symbol; each text card names the feature (e.g., "fence," "path," "building")
 2. Place the symbol cards face up at the far end of the area, organized by team (left side, right side)
 3. Place the text cards face down next to the symbol cards for each team
 4. Post the map legend where both teams can study it before the relay begins
@@ -126,4 +126,4 @@ Adds energy and competition to symbol learning while building teamwork and commu
 
 ### Description Relay *(variation)*
 
-Run exactly like Symbol Relay, but the cards show control description pictograms (the IOF's standardized picture language for checkpoint locations) instead of map symbols. Good for groups that already know the basic map symbols and are ready for the next layer of orienteering literacy. Introduce a few pictograms before the first round so teams aren't guessing blind.
+Run exactly like Symbol Relay, but the cards show control description pictograms (the IOF's standardized picture language for checkpoint locations) instead of map symbols. Good for groups that already know the basic map symbols and are ready for the next layer of orienteering literacy. Print the [Description Relay cards](pathname:///downloads/description-relay-cards.pdf). Introduce a few pictograms before the first round so teams aren't guessing blind.

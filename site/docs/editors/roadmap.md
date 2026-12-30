@@ -128,8 +128,7 @@ Design decisions in `notes/site-navigation-redesign.md`. The hub is done. July 2
 
 ### Camp curriculum (from the December 2026 comparison with the old Google Site)
 
-- **Symbol Relay cards.** Make a printable ISSprOM set (schoolyard symbols plus a few forest ones) and link it from the Symbol Relay page. The old deck has 9 unique cards, mostly forest symbols. The full activity write-up on the Google Site is a placeholder.
-- **Description Relay cards.** Control description pictograms. The old slide deck is empty.
+- **Review and revise the relay cards.** First versions of the Symbol Relay and Description Relay cards are linked from the [Symbol Relay](/activities/core/symbol-relay) page (December 2026). Try them with a group, then check the choice of symbols. The clue sheet maker's Symbol-O set still says "Drinking Fountain" and "Bench"; consider "Water feature" and "Man-made object" there too. The full activity write-up on the old Google Site is a placeholder.
 - **Vampire-O in the camp lessons**, as a variation on Score-O. It has an activity page but is not in any camp lesson.
 - **All-Camp Team Treasure Hunt.** It is named as the culminating activity but has no plan.
 - **Drop-in format.** Some camps let campers choose each day whether to come. Consider adding guidance for new and returning campers in the same session.

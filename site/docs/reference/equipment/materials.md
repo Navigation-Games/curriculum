@@ -88,7 +88,7 @@ Matching cards, one with a map symbol and one with its name. Each team needs a s
 
 | | |
 |---|---|
-| **Where to get** | Draw or print your own and cut them apart |
+| **Where to get** | Print them from the [Symbol Relay](/activities/core/symbol-relay) page and cut them apart |
 | **Alternatives** | Index cards with symbols drawn in marker |
 | **Used in** | Symbol Relay |
 | **Learning connection** | Matching a symbol to its name builds the map vocabulary students use on every course. |

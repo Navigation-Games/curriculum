@@ -63,7 +63,7 @@ const materialEntries: MaterialInfo[] = [
   {
     name: 'Symbol relay cards',
     description: 'Matching cards, one with a map symbol and one with its name. Each team needs a set.',
-    whereToGet: 'Draw or print your own and cut them apart',
+    whereToGet: 'Print them from the Symbol Relay activity page and cut them apart',
     alternatives: 'Index cards with symbols drawn in marker',
     usedIn: 'Symbol Relay',
     learningConnection: 'Matching a symbol to its name builds the map vocabulary students use on every course.',
