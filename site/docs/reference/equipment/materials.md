@@ -71,6 +71,28 @@ Detailed maps showing terrain features using standard orienteering symbols and c
 | **Used in** | Map Walk, Score-O, Point-to-Point |
 | **Learning connection** | Real orienteering maps are the end goal. Students progress from pattern maps (Geometric-O) to orienteering maps (Map Walk, Score-O). The detailed symbols connect classroom map-reading to real-world navigation. |
 
+#### Map legend {#map-legend}
+
+A key showing what each symbol on the map means.
+
+| | |
+|---|---|
+| **Where to get** | Copy the legend from your orienteering map, or draw one on poster paper |
+| **Alternatives** | A handout with only the symbols on your map |
+| **Used in** | Symbol Relay, Symbol-O |
+| **Learning connection** | The legend lets students look up a symbol and connect it to a real feature. |
+
+#### Symbol relay cards {#symbol-relay-cards}
+
+Matching cards, one with a map symbol and one with its name. Each team needs a set.
+
+| | |
+|---|---|
+| **Where to get** | Draw or print your own and cut them apart |
+| **Alternatives** | Index cards with symbols drawn in marker |
+| **Used in** | Symbol Relay |
+| **Learning connection** | Matching a symbol to its name builds the map vocabulary students use on every course. |
+
 ## Checkpoint Supplies
 
 #### Animal pictures <span className="ng-kit-badge"><img src="/img/ng-logo-icon.svg" alt="" />NG Kit</span> {#animal-pictures}

@@ -69,6 +69,8 @@ Design decisions in `notes/site-navigation-redesign.md`. The hub is done. July 2
 
 - **Animal-O with electronic timing video.** A separate video for teachers who have electronic timing. Reuse footage from the unfinished "Animal O Draft Video" and "How to play Animal Orienteering." Activity videos should otherwise not show electronic timing.
 
+- **Fix the 2023 Navigation Games interview video (V0195, "NG Sponsors video").** Ethan Childs, Tony Siddall and David Landrigan on what kids get from orienteering, edited by Tom Dagicour (6:50). Being published as is (December 2026). When someone next edits it: correct "Ethan CHILD" to "Ethan Childs" in the credits, and finish the copyright line, which stops at "all rights". Also worth fixing then: the raw 360 camera footage at 3:35 to 3:52 and the near-silence around 3:30. Once it is on YouTube, consider embedding it on the curriculum [About](/about/) page.
+
 - **Remove the stale `content/video-scripts/` copies.** The published scripts are in `site/docs/editors/video-scripts/`. The old copies in `content/` have drifted and are easy to edit by mistake.
 
 - **More visuals.** Activity pages and lesson plans need more photos, diagrams, and setup images throughout the curriculum.
@@ -124,7 +126,26 @@ Design decisions in `notes/site-navigation-redesign.md`. The hub is done. July 2
 
 - **Extract shared CSS into reusable classes.** Button styles, popover styles, and other visual patterns are currently duplicated across component CSS modules. Pull shared styles into a single stylesheet so components reuse the same classes.
 
+### Camp curriculum (from the December 2026 comparison with the old Google Site)
+
+- **Symbol Relay cards.** Make a printable ISSprOM set (schoolyard symbols plus a few forest ones) and link it from the Symbol Relay page. The old deck has 9 unique cards, mostly forest symbols. The full activity write-up on the Google Site is a placeholder.
+- **Description Relay cards.** Control description pictograms. The old slide deck is empty.
+- **Vampire-O in the camp lessons**, as a variation on Score-O. It has an activity page but is not in any camp lesson.
+- **All-Camp Team Treasure Hunt.** It is named as the culminating activity but has no plan.
+- **Drop-in format.** Some camps let campers choose each day whether to come. Consider adding guidance for new and returning campers in the same session.
+- **One camp shopping list** with quantities (20 checkpoint flags, 20 pin punches, compasses, flagging tape, 10 to 15 night controls).
+- **Camp planning videos.** Review the three Camp Belknap meetings (#2 to #4, transcripts in Drive with the recordings) for material to add. Meeting #1 has slides but no recording found.
+- **Why orienteering page.** Consider bringing over from the old page the shrinking "home range" study (Rissotto and Tonucci 2002), the hippocampus and navigation paper (Buzsaki and Moser 2013), the adventure education review (Lee and Zhang 2019), the screen time contrast, and the mention of testing curricula with schools in math as well as PE.
+
+- **Clue sheet maker.** Finish it, including Symbol-O clue sheets, and get the word out.
+
+### OUSA skill levels table
+
+- **Make the [OUSA skill levels table](/reference/frameworks/ousa-skill-levels/) more accurate.** Show plainly what we don't cover, what the camp progression covers but the school one doesn't, and why. Check skills such as orienting the map with a compass, the safety procedures, and judging how much of a leg is completed.
+
 ### Build and tooling
+
+- **Test deployment for the advisor and course tutor.** Deploying with `gcloud` from a laptop sends whatever is in the folder to production, including another branch or uncommitted edits. Add a way to try changes first, such as a Cloud Run revision with no traffic (`--no-traffic --tag test`) or a second service, and a deploy script that stops unless the folder is on `main`, clean and up to date. A test copy should not write to the real conversation log or email real reviewers.
 
 - **Automate content build on GitHub.** Right now, editing a content file on GitHub does not regenerate the site pages. The CI workflow runs the build, but the generated output is not committed back.
 

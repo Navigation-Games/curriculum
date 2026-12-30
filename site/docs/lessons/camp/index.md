@@ -5,22 +5,20 @@ sidebar_position: 2
 
 # Orienteering at Camp
 
-Orienteering teaches kids to read a map, make decisions, and find their way. At camp, you have the time, the space, and the relationships to go deep with it. The same activities used in school PE work here, but the framing shifts: less about standards, more about independence, resilience, collaboration, and connection to the outdoors.
+Orienteering teaches kids to read a map, make decisions, and find their way. Compared to a school setting, a camp often has more terrain which is not as familiar to the campers as the school grounds typically are for schoolchildren. This allows development of more advanced map reading and navigation skills. Camps also have more scheduling flexibility, and it's easier to create a large all-camp game like a Score-O, Treasure Hunt, or even an after-dark Vampire-O.
 
 ## Why orienteering works at camp
 
-Most people walk around convinced they are bad with directions. Kids pick this up early. They hear adults say "I could never read a map" and absorb the idea that navigation is a talent you either have or you do not.
+Lots of kids have heard an adult say "I could never read a map" and decided that navigation is a talent you either have or you don't.
 
-Orienteering pushes back on this. The progression is designed so that every step is achievable. In Animal-O, you are just finding animals on cones. In Map Walk, a leader is right there with you. By the time you are navigating on your own in Score-O, you have already succeeded at simpler versions of the same skill. You have evidence that you *can* do this.
+In orienteering they learn it a step at a time. In Animal-O, you are just finding animal pictures. In Map Walk, a leader is right there with you. By the time you are navigating on your own in Score-O, you have already succeeded at simpler versions of the same skill.
 
-This is growth mindset in practice. Not a poster on the wall, but a sequence of experiences that builds genuine belief: "I figured out map symbols. I found checkpoints on my own. I used a compass. I can learn this."
-
-Several things in the curriculum reinforce this:
+Some things we do to support that:
 
 - **Accuracy over speed.** Finding one checkpoint correctly is a success. The messaging throughout is that getting it right matters more than getting it fast. This protects kids who need more time from feeling like they are falling behind.
 - **Visible progress.** Reflection questions make learning visible: "Was it easier the second time? Why?" When a camper notices that they are improving, that is more powerful than being told they are doing well.
 - **Normalizing struggle.** The safety progression includes "it is OK to get lost" as an explicit talking point (Session 4). See [Being Lost](#being-lost) below.
-- **Real skills, real transfer.** Orienteering is not a contrived exercise. Reading terrain, making route decisions under uncertainty, recovering from mistakes: these are genuine skills that transfer to hiking, travel, and everyday wayfinding.
+- **Skills they can use.** Reading terrain, choosing a route and recovering from a mistake help on a hike, on a trip and around town.
 
 ## What camp leaders say
 
@@ -34,36 +32,32 @@ Several things in the curriculum reinforce this:
 
 ## Being lost {#being-lost}
 
-Getting lost is not just a navigation problem. It is an emotional experience. Confusion, frustration, sometimes a flash of panic. Most adults have felt this and developed coping strategies (or avoidance strategies). Kids are still building theirs.
+Getting lost can be upsetting. Most adults have felt the confusion, frustration or flash of panic, and have found ways to handle it (or to avoid it). Kids are still working that out.
 
-The curriculum treats being lost as something to prepare for, not something to prevent. The safety progression builds toward it deliberately:
+We expect campers to get lost sometimes, and we get them ready for it over several sessions:
 
 1. **Session 1**: Boundaries and the gathering signal. You know the limits. You know how to come back.
 2. **Session 3**: The safety bearing. If you are truly turned around, you have one compass direction that will always get you back to a road or a boundary.
 3. **Session 4**: The explicit conversation. "Everyone gets lost sometimes. Good navigators are not people who never get lost. They are people who know what to do when they are."
 4. **Session 5**: Relocation strategies. Stop. Look at your map. Find one feature you can see and match it to the map. Work from there.
 
-Leaders should make space for conversation about what it *feels like* to be confused about where you are. Name the emotion. Talk about what helps: stopping instead of running, looking around instead of staring at the map, asking for help instead of pretending you are fine. These are life skills disguised as orienteering skills.
+Talk with campers about what it *feels like* to be confused about where you are. Name the emotion. Talk about what helps: stopping instead of running, looking around instead of staring at the map, asking for help instead of pretending you are fine.
 
 See also: [Growth Mindset](/reference/frameworks/skill-concept-sequence#growth-mindset) and [Being Lost](/reference/frameworks/skill-concept-sequence#being-lost) in the [Navigation Games Progression](/reference/frameworks/skill-concept-sequence) for how these ideas show up across the full curriculum.
 
 ## What the program builds
 
-Orienteering at camp is not just an outdoor activity. It is a progression that builds real skills, and those skills connect to bigger things.
-
-**Map reading and spatial thinking.** By the end of six sessions, campers can orient a map, match symbols to terrain, take a compass bearing, and navigate a course. These are genuine orienteering skills, not simplified versions.
+**Map reading and spatial thinking.** By the end of six sessions, campers can orient a map, match symbols to terrain, take a compass bearing, and navigate a course.
 
 **Decision-making.** Route choice in orienteering means weighing options with incomplete information. Do I follow the trail (safe but long) or cut through the woods (shorter but I might lose my place)? Campers practice making these calls, living with the results, and adjusting.
 
-**Collaboration.** Partner roles (Navigator and Checker) give every camper a defined job. Star Relay requires trust and communication. Checkpoint Copy Relay demands teamwork under time pressure. These are not forced group activities. The orienteering format creates genuine reasons to work together.
+**Collaboration.** With partner roles (Navigator and Checker), every camper has a job. In Star Relay they have to communicate and trust each other, and Checkpoint Copy Relay takes teamwork under time pressure.
 
-**Independence and self-reliance.** The progression moves from leader-guided (Map Walk) to fully independent (courses). By Session 6, campers are navigating on their own, making their own decisions, and solving their own problems. This is what camp is for.
-
-**Orienteering as metaphor.** Being lost and finding your way. Reading your environment. Trusting your preparation. Recovering from a wrong turn without falling apart. These transfer far beyond the woods.
+**Independence.** Campers start with a leader beside them (Map Walk). By Session 6 they are running courses on their own.
 
 ## Ways camps can use orienteering
 
-Orienteering is flexible. Camps use it as:
+Camps use orienteering as:
 
 - **A standalone activity block.** A one-time session where campers learn the basics and do a simple course. Works as a special event or a rainy-day alternative if you have an indoor space.
 - **A recurring program.** Progressive skill-building across a camp session, from introductory games to map reading to independent navigation. That is what the [Skill Development curriculum](full) is for.
@@ -103,12 +97,12 @@ A two-week program building from basic map navigation through compass work, rout
 ### Three first steps
 
 1. **Get a map of your property.** Any map works to start, even a rough sketch of the camp grounds. When you are ready for a real orienteering map, [Orienteering USA's Youth Mapping Program](https://orienteeringusa.org) connects organizations with professional cartographers, and Navigation Games can help. See [Maps](/reference/equipment/maps/).
-2. **Plan activities from existing lesson plans.** You do not have to build a program from scratch. The [Camp Intro](intro) and [Skill Development](full) curricula on this site are free: lesson plans, progressions, and activity guides.
-3. **Find a champion and connect with the local orienteering community.** Pick a staff member to own the program, and have them attend a local club event before the summer. There is nothing like actually doing orienteering to understand how to teach it. Find the nearest club through the [OUSA club directory](https://orienteeringusa.org/events/clubs/). Local clubs are also a great source of volunteers, expertise, and borrowed equipment.
+2. **Plan activities from existing lesson plans.** You do not have to build a program from scratch. The [Camp Intro](intro) and [Skill Development](full) curricula on this site provide lesson plans, progressions, and activity guides.
+3. **Find a champion and connect with the local orienteering community.** Pick a staff member to own the program, and have them attend a local club event before the summer. Doing orienteering yourself is the best way to understand how to teach it. Find the nearest club through the [OUSA club directory](https://orienteeringusa.org/events/clubs/). Local clubs are also a great source of volunteers, expertise, and borrowed equipment.
 
 ### Safety checklist
 
-Safety in orienteering is very manageable, and courses for children are designed with it in mind: checkpoints in accessible, visible locations, kids on foot at walking or jogging pace. The essentials:
+Courses for children are designed with safety in mind: checkpoints in accessible, visible locations, kids on foot at walking or jogging pace. The essentials:
 
 - **Boundaries.** Every course has clearly defined boundaries: roads, fences, streams, or flagging tape. Walk or run the boundary together before anything else. This is the single most important safety rule.
 - **Safety bearing.** One direction that always leads back to a road or known feature. Teach it before sending campers into the more remote parts of camp (introduced in Session 3 of the Skill Development curriculum).
@@ -124,7 +118,7 @@ And remember that the skills themselves reduce risk: campers who know their way 
 
 The main upfront costs are the map and basic equipment.
 
-- **The map** is a one-time investment you will use for years. A professionally made orienteering map of a camp property may run a few thousand dollars depending on the area's size, and Orienteering USA has grants that can cover part of it. Updates every few years are much cheaper than the original. You can start free with a hand-drawn map.
+- **The map** is a one-time investment you will use for years. A professionally made orienteering map of a camp property may run a few thousand dollars depending on the area's size, and Orienteering USA has grants that can cover part of it. Updates every few years are much cheaper than the original. You can start with a hand-drawn map.
 - **Equipment** is modest: a basic set of 20 checkpoint markers runs around $300, and compasses can wait until the compass sessions. The [Navigation Games kit](/reference/equipment/kits/) covers the introductory activities.
 - **Ongoing costs are mostly staff time**: someone to organize the program, set courses, run activities, and reset equipment between groups. Training existing staff folds this into your existing labor budget.
 
@@ -134,17 +128,13 @@ Camp counselors do not need orienteering experience, but they do need to experie
 
 ### Achievement system
 
-A sticker or badge system can motivate campers and give them a reason to come back next summer. The idea: earn recognition for completing sessions or demonstrating skills, with levels designed so that a camper who attends four of six sessions can reach Level 1. Full completion requires returning the following year. Details are still being developed with Kieran and Evalin.
-
-### OUSA Skills Recognition
-
-The camp curriculum aligns with the [Orienteering USA Skills Recognition Program](https://orienteeringusa.org/). Campers who complete the introductory activities plus compass work meet all the requirements for the OUSA Level 1 badge. Completing all the skill development activities gets them 80-90% of the way through Level 2. This is not a prerequisite or something to push on campers, but it is a nice option for older campers who want to continue orienteering outside of camp. Leaders can mention it as a pathway for anyone who gets interested in the sport.
+A sticker or badge system lets campers earn recognition for completing sessions or demonstrating skills. Camps may also consider working toward levels 1 and 2 of the [Orienteering USA Skills Recognition Program](https://drive.google.com/file/d/13Rq5-sszlnE6CczbXqaoe35IRPRksfo2/view), which can guide further development of your camp curriculum once you've introduced the basics.
 
 ### Reference materials
 
-- [Adapting for All Learners](/reference/adaptations/) -- adaptations for developmental delays, autism, mobility challenges, hearing loss, vision impairment, and English language learners
-- [SEL Program Quality Assessment](/reference/frameworks/sel-pqa/) -- how the curriculum maps to the SEL PQA observation rubric used by the American Camp Association
-- [Checkpoints](/reference/equipment/controls-and-punches/) -- checkpoint markers, pin punches, punch cards, and answer keys
-- [Navigation Games Kits](/reference/equipment/kits/) -- what is in the kit and how to use it
-- [Maps](/reference/equipment/maps/) -- orienteering maps for camp settings
-- [Glossary](/reference/glossary/) -- terms used in the curriculum
+- [Adapting for All Learners](/reference/adaptations/): adaptations for developmental delays, autism, mobility challenges, hearing loss, vision impairment, and English language learners
+- [SEL Program Quality Assessment](/reference/frameworks/sel-pqa/): how the curriculum maps to the SEL PQA observation rubric used by the American Camp Association
+- [Checkpoints](/reference/equipment/controls-and-punches/): checkpoint markers, pin punches, punch cards, and answer keys
+- [Navigation Games Kits](/reference/equipment/kits/): what is in the kit and how to use it
+- [Maps](/reference/equipment/maps/): orienteering maps for camp settings
+- [Glossary](/reference/glossary/): terms used in the curriculum

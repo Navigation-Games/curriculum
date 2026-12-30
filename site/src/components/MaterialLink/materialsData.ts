@@ -53,6 +53,22 @@ const materialEntries: MaterialInfo[] = [
     kit: true,
   },
   {
+    name: 'Map legend',
+    description: 'A key showing what each symbol on the map means.',
+    whereToGet: 'Copy the legend from your orienteering map, or draw one on poster paper',
+    alternatives: 'A handout with only the symbols on your map',
+    usedIn: 'Symbol Relay, Symbol-O',
+    learningConnection: 'The legend lets students look up a symbol and connect it to a real feature.',
+  },
+  {
+    name: 'Symbol relay cards',
+    description: 'Matching cards, one with a map symbol and one with its name. Each team needs a set.',
+    whereToGet: 'Draw or print your own and cut them apart',
+    alternatives: 'Index cards with symbols drawn in marker',
+    usedIn: 'Symbol Relay',
+    learningConnection: 'Matching a symbol to its name builds the map vocabulary students use on every course.',
+  },
+  {
     name: 'All-checkpoints map',
     description: 'A single map showing the correct locations of all checkpoints.',
     whereToGet: 'Create during setup by marking checkpoint locations on a blank map',
@@ -200,6 +216,9 @@ const materialEntries: MaterialInfo[] = [
 
 const keywordMap: Record<string, string> = {
   'electronic timing': 'Electronic timing equipment',
+  'symbol card': 'Symbol relay cards',
+  'text card': 'Symbol relay cards',
+  legend: 'Map legend',
   sportident: 'Electronic timing equipment',
   checkpoint: 'Checkpoint markers',
   clue: 'Clue sheets',
