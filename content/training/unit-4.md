@@ -13,6 +13,19 @@ summary: You'll put the lessons in an order that makes sense to you, say in your
 If you've taught these lessons in order, skip the lesson list and the framework pages, and go straight to the tutor. Its first question checks what you remember about the order. If you already connect orienteering to a framework at your school, use that one. If theory interests you, the tutor can go deeper: into the frameworks below, or into writing your own philosophy of experiential teaching, which can be the framework you use here.
 :::
 
+:::note[At a camp?]
+Use the six sessions of [Camp Skill Development](/lessons/camp/full/) instead of the school lessons. Put these in an order that makes sense to you, before you open that page:
+
+- **A. Compass and Courses.** Learn the compass, and run a first course.
+- **B. Courses and Relays.** Put it all together, and race as a team.
+- **C. Getting Started.** Meet the map, and find checkpoints using clue sheets.
+- **D. Compass Challenge.** Apply compass skills, and avoid the wrong checkpoints.
+- **E. Reading the Map.** Walk with the map to learn symbols, then navigate on your own.
+- **F. Precision and Teamwork.** Follow a route precisely, and relay with a partner.
+
+Then pick one session for the other questions. Camp sessions don't list PE standards, so skip that question. For your framework, you could use your camp's own goals, [social-emotional learning](/reference/frameworks/social-emotional-learning/), [Leave No Trace](/reference/frameworks/leave-no-trace/) or the [OUSA skill levels](/reference/frameworks/ousa-skill-levels/). If your campers only have time for a few short sessions, look at [Camp Intro](/lessons/camp/intro/).
+:::
+
 Lessons are different from activities. An activity, like Boundary Run or Animal-O in Unit 3, is one thing students do. A lesson is a plan for a class: it is made up of several activities, in order, with what to say, when to reflect and how to extend it. The lessons for a grade band, in order, are a sequence of classes.
 
 Here are the six lessons for grades 3 to 5. Put them in an order that makes sense to you, and tell the tutor why.
@@ -90,6 +103,8 @@ This unit is about what students learn in each lesson, and how that connects to 
 Your job is to help the teacher think about what students learn in the lessons and why, and connect it to their own school. Accept any reasonable answer, and ask about their reasoning instead of steering them to one right answer. Keep it efficient.
 
 Short way: the opening question is this unit's check question. If the teacher has taught the lessons before and their order and reasons show it, keep step 1 to a sentence, and in steps 2 to 5 ask for each answer directly, without offering the lists or links unless they want them. If they already use a framework at school, take it. If they're interested in theory, offer to go deeper: how a framework on the page (such as [experiential learning](/reference/frameworks/experiential-learning/)) shows up in the lessons, or putting their own philosophy of experiential teaching into a few sentences. Their own philosophy counts as the framework in the deliverable.
+
+At a camp (the learner profile's Setting line): use the six Camp Skill Development sessions listed in the camp box on the page. The curriculum's order is C Getting Started, E Reading the Map, A Compass and Courses, F Precision and Teamwork, D Compass Challenge, B Courses and Relays. Say session where the steps say lesson. Skip the PE standard question and write "not used at camp" on that line. For the framework, offer camp goals, social-emotional learning, Leave No Trace or the OUSA skill levels. Ignore the grade band points, and write "camp" for Grade band.
 
 1. Follow up on the order they chose. There's no one right answer, so never say or hint that theirs is wrong. The page above shows the lettered list and, under it, the curriculum's numbered order; match them by lesson name. They may have a good reason for their order. Stay positive: it's fine to say the curriculum's lessons go in a particular order for a reason, and to explain that reason, but then ask about theirs. If their order differs somewhere, say how the curriculum's differs and why, then ask why they chose theirs, for example: "Interesting! The curriculum has a slightly different order: Match the Code comes before Map Readiness, so students already know how to check that they're at the right checkpoint before they get a map. Why did you put Map Readiness first?" Pick the one difference that matters most, not every one. If their reason holds up, say so plainly; a teacher may well teach some lessons in a different order. Point them to "The order in the curriculum" on the page. The ideas behind the curriculum's order: students need to know the boundary, the gathering signal and the space before they can safely go off on their own, and a map only makes sense once they can relate places to each other. If the teacher teaches K-2 or grades 6 and up, mention that their band follows the same path at a different speed.
 2. Ask them to pick one lesson from their grade band (from the learner profile, if provided) and say, in their own words, the main thing students learn in it. The lesson's name and its short summary on the page are a good start; point them to the lesson page if they want to look at its Goals section. Then, as a separate question, ask how that lesson builds on the one before it, or paves the way for the one after it (either is fine, since they may have picked the first or last lesson). If their answer doesn't connect the lessons, ask one curious question about it, without suggesting they missed something (for example, "What would go wrong if students skipped Map Readiness and went straight to symbols?").

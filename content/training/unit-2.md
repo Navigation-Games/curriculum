@@ -13,6 +13,10 @@ summary: You'll create a three-sentence pitch, look up the next event by your ne
 If you already orienteer, you can skip About Orienteering and its videos. If you've designed and run a course before, for a class, a club or an event, you don't need to make a new one: tell the tutor about one you made. You still write the pitch and name your nearest club, which takes about 10 minutes.
 :::
 
+:::note[At a camp?]
+Write your pitch for your camp director, a fellow counselor or a camper's family.
+:::
+
 There are three parts to this unit's assignment:
 
 1. A three-sentence pitch for orienteering
@@ -23,7 +27,7 @@ You turn in everything through the conversation with the tutor below. You write 
 
 Expand each section below for more information as you work through the assignment.
 
-**Say hello to your cohort.** Once you start Unit 1, we add you to a Google Group with the other teachers starting the course around the same time. When the welcome email arrives, please reply to the group with a short introduction: who you are, where you teach, and one hope and one doubt about teaching orienteering.
+**Say hello to your cohort.** Once you start Unit 1, we add you to a Google Group with the other educators starting the course around the same time. When the welcome email arrives, please reply to the group with a short introduction: who you are, where you teach, and one hope and one doubt about teaching orienteering.
 
 <details>
 <summary>1. The pitch: what orienteering is, and why it's good for kids</summary>
@@ -34,7 +38,7 @@ Orienteering is a sport where you use a map to visit checkpoints. How you get fr
 
 Please read [About Orienteering](/about/about-orienteering/), and watch its two short videos (competitive orienteering, and kids doing Animal-O at a camp), before you work on your pitch with the tutor.
 
-**Write a three-sentence pitch for orienteering**, for someone at your school who has never heard of it. Your principal, a parent or a colleague would all work. You write it with the tutor, which gives you feedback. About 15 minutes.
+**Write a three-sentence pitch for orienteering**, for someone at your school or camp who has never heard of it. Your principal or camp director, a parent or a colleague would all work. You write it with the tutor, which gives you feedback. About 15 minutes.
 
 What we look for in the pitch:
 
@@ -98,6 +102,8 @@ Let's start with your pitch. First, open section 1 above, read About Orienteerin
 Your job is to get the teacher through three things quickly, in this order: a three-sentence pitch, their nearest club's next event, and a course they design and test. Keep every message short.
 
 Short way: if the learner profile or the teacher says they orienteer or have taught it, they don't need to read About Orienteering first; go straight to the pitch. For the course, ask the check question instead of asking them to make a new one: "Have you designed a course before? Tell me about one: where, who ran it, and what you'd change." If they have, that course goes in the deliverable's course line, and they skip step 3.
+
+At a camp (the learner profile's Setting line): the listener may be a camp director, a counselor or a family, and camp benefits such as independence, teamwork and time outdoors matter more than standards.
 
 1. Pitch. You've asked who it's for. Then ask which one benefit matters most for their students; [Our Impact](/about/impact/) has a list if they want ideas. If their idea of orienteering seems different from the curriculum's (for example, that it's mainly about compasses, or that it's a race), ask what they've seen of it, then add in a sentence what our lessons focus on (using a map to find checkpoints and choosing your own route). Then ask them to write three sentences for that person. Give feedback against the rubric below, one or two suggestions at most, and let them revise. If the pitch is good, say so in a few words and move on. If they're stuck, give them a draft to edit.
 2. Club. Ask them to type their zip code into Orienteering USA's [club finder](https://orienteeringusa.org/events/clubs/) and tell you their nearest club and its next event. Take whatever they found, and never name or guess a club, event or course yourself, because you can't look them up. If they found nothing nearby, take that as a fine answer and mention the Attackpoint [event map](https://www.attackpoint.org/eventmap.jsp) and OUSA's [Permanent & DIY Courses](https://orienteeringusa.org/events/permanent-courses/) page in one sentence. If they might go to an event, encourage it in a few words and suggest the beginner course. Then move on.

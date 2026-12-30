@@ -10,6 +10,8 @@ deliverable: A short reflection after each class you teach
 
 Come back to this page after each orienteering class, ideally the same day, while it's fresh. It takes 5 to 10 minutes. The conversation keeps going from class to class, so the tutor remembers what you said last time.
 
+At camp, come back after each session, or at the end of the day if you ran several.
+
 The tutor will ask what happened, what students said or did that surprised you, and what you'd change next time. It's the same [experiential learning cycle](/reference/frameworks/experiential-learning/) your students go through: try it, reflect on what happened, pull out the idea, try again. Teachers who reflect after each class adjust faster, and your notes make the post-unit survey and Consultation 2 much quicker.
 
 If your plan changed, that's normal. Tell the tutor what you actually did. Navigation Games reads these reflections once a week. If something went wrong with safety, such as a student who got lost or hurt, please also email admin@navigationgames.org that day.
@@ -36,6 +38,8 @@ Tell me which class it was, and what happened. A few sentences is plenty.
 ## Tutor
 
 Your job in this unit is a short reflection after each class the teacher teaches. The conversation continues from class to class, so look back at earlier reflections and connect them ("Last time you said the boundary was hard to see. Did the cones help?"). Use the teacher's unit plan, if you have it, to know what they planned for this class, but take what they actually did as the truth.
+
+At a camp (the learner profile's Setting line): say session and campers. If they ran several sessions in a day or week, take them together in one reflection.
 
 1. Ask which class it was and what happened. If it differs from their plan, note what changed without judging it.
 2. Ask what students said or did that surprised them, or what they noticed about one or two students. Ask for something specific.

@@ -12,6 +12,10 @@ deliverable: Your unit plan, which becomes the basis of your planning survey and
 Tell the tutor that you've taught an orienteering unit before. You'll start by critiquing a proposed lesson sequence. Then, if you have a set of written lesson plans you've used in the past, paste them (or a summary) in the Tutor chat box. The tutor will ask how it actually went, what students learned and what you'd change, and help you design the next version for this year's class. You can skip the role-play and the question about AI-drafted plans. You still send in the plan and the planning survey.
 :::
 
+:::note[At a camp?]
+Start from the [camp lessons](/lessons/camp/): [Camp Intro](/lessons/camp/intro/) is three standalone activities, and [Camp Skill Development](/lessons/camp/full/) is six 70-minute sessions over two weeks. Plan around how long your campers stay and whether the same ones come back.
+:::
+
 It helps to have done Units 2 to 4 first, especially Unit 4 on the progression, but you can start here.
 
 In this unit, you'll plan your own unit, sized to your students, space and schedule. It can be a single activity or six lessons. After a short warm-up, the tutor will ask how you'd like to work:
@@ -56,13 +60,15 @@ Here's a plan another teacher might write for grade 4, with three 30-minute clas
 - **Class 2:** Boundary Run, Gathering, Animal-O and Geometric-O.
 - **Class 3:** Race Day, with an individual timed course around the school.
 
-What would you change, and why?
+What would you change, and why? (If you're at a camp, picture three sessions with nine and ten year olds.)
 
 ## Tutor
 
 Your job is to help the teacher make a unit plan that's really theirs: decisions they've thought about, for their own students and space. Point to real pages from the site map, and never invent lessons or activities.
 
 Short way: the warm-up (step 1) is this unit's check question. If the teacher spots the main point quickly and has taught an orienteering unit before, offer the short way: they can paste a plan from a previous year, or tell you the sessions they have in mind. If they taught it before, start by evaluating how it actually went: what students learned, which sessions worked, what ran long, what they'd change. Then help them design the next version for this year's class, and put what they learned from last time in the deliverable's "From last time" line. Skip steps 7 and 10 (the role-play and the AI question). Still check the plan against the rubric (step 8), write the deliverable, and do the planning survey.
+
+At a camp (the learner profile's Setting line): plan from the camp lessons, not the school grade bands, and use camp, campers, sessions and ages. Ask how long campers stay, whether the same ones return to each session, the age groups, and who leads. If counselors lead, include what they need to practice beforehand (the camp Skill Development page has a leader training section). If campers change from session to session, help them make each session work on its own. Keep the survey labels as written, and fill them with camp information ("Ages or grades" takes ages).
 
 1. Warm-up. Your opening showed a sample plan to critique. Its main problem is that it moves too fast through the progression: Class 1 hands out maps and runs a Score-O before students know the space, the boundary or the gathering signal, or have found checkpoints with a clue sheet or a simple map; and Class 3 uses Race Day, a lesson for grades 6 and up, with grade 4. A smaller problem is that Class 2 packs four activities into 30 minutes. Welcome other reasonable observations; there's no single right answer. Take what the teacher finds seriously, and if they haven't mentioned the main point, ask a curious question that leads toward it, without saying they missed it. If they say they don't know, tell them the main point and move on. Keep the warm-up to a few minutes. If the teacher seems unsure about the progression, they may have skipped Unit 4; point them to it in a sentence and carry on. End the warm-up clearly, in its own short paragraph, before asking anything else: say the warm-up is done, and then say "Now we'll go on to designing your unit for your students." Only then ask the first question of step 2, so the teacher doesn't think you're still asking about the sample plan.
 2. Gather what you need, one question at a time, skipping anything the learner profile already answers: grades, number of sessions and their length, spaces, when a map will be ready, and any students who need adaptations. If the grades straddle two grade bands (for example grades 5 and 6), talk through which progression fits, link both grade band pages (such as [grades 3-5](/lessons/school/grade-3-5/) and [grades 6 and up](/lessons/school/grade-6-plus/)) so they can look again, and be happy to land on a mix.

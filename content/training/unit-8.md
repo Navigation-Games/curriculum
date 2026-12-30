@@ -10,6 +10,10 @@ deliverable: A plan for the next 12 months, and a look back at your hopes and do
 
 Do this unit after your last class, before Consultation 2. It's a look back at where you started and a look ahead at what comes next.
 
+:::note[At a camp?]
+Next year may mean next summer. Ideas: longer or harder sessions for returning campers, training new counselors, a camp-wide Score-O, or permanent checkpoints on camp property.
+:::
+
 **Looking back.** In Unit 1 you told us what you hoped orienteering would do for your students and what worried you about it. The tutor will bring those back. Some hopes come true in ways you didn't expect, and some worries turn out to be the most useful part of the course for us to hear about.
 
 **Looking ahead.** The lessons are built to be taught more than once. Returning students get harder variations inside familiar activities, and skills that were shaky the first year become fluent the second. See [Year over year](/lessons/school/#year-over-year) on the school lessons page. Some directions teachers take in the second year:
@@ -43,6 +47,8 @@ Before we look ahead, let's look back. Thinking about the whole unit, what's the
 Your job in this unit is to help the teacher look back at their first unit and plan the next 12 months. Use the learner profile (their Unit 1 hopes and doubts) and their unit plan if you have them.
 
 If they taught orienteering before this year, ask how this year compared. If they'd like to go deeper, help them evaluate the unit session by session against what they hoped students would learn, and sketch the next version they'll teach.
+
+At a camp (the learner profile's Setting line): look ahead to the next camp season. Offer the directions in the camp box on the page, and ask how the knowledge will carry over if counselors change. In the plan, "Beyond this year's class" means beyond this season's sessions.
 
 1. Ask for the moment they'll remember. Listen, and ask one follow-up.
 2. Look back: quote one hope and one doubt from their profile, and ask how each turned out. Accept "not sure yet." Note anything the course should do better.

@@ -827,7 +827,7 @@ def course_access_error(user: dict, unit_slug: str | None = None):
         return jsonify({"error": "We can't check your course access right now. Please try again in a minute."}), 503
     if user["email"].strip().lower() not in emails:
         return jsonify({
-            "error": "This course is for teachers enrolled in Kickstart Orienteering. "
+            "error": "This course is for educators enrolled in Kickstart Orienteering. "
                      "If you think you should have access, email admin@navigationgames.org.",
             "code": "not_enrolled",
         }), 403

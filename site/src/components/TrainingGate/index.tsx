@@ -84,7 +84,7 @@ export default function TrainingGate({unit, children}: Props): React.ReactElemen
       <div className={styles.gate}>
         <p className={styles.heading}>Sign in to start this unit</p>
         <p>
-          This course is for teachers and school leaders taking part in Kickstart Orienteering. Sign in with
+          This course is for educators at schools and camps taking part in Kickstart Orienteering. Sign in with
           the email address we have for you. Your conversations are saved to your account, so you can stop and
           pick up again later, on any computer.
         </p>
@@ -147,7 +147,7 @@ export default function TrainingGate({unit, children}: Props): React.ReactElemen
       <div className={styles.gate}>
         <p className={styles.heading}>This address isn't enrolled in the course yet</p>
         <p>
-          The course is for teachers taking part in Kickstart Orienteering. If you were expecting access,
+          The course is for educators taking part in Kickstart Orienteering. If you were expecting access,
           sign in with the address we have for you, or write to{' '}
           <a href="mailto:admin@navigationgames.org">admin@navigationgames.org</a> and we'll sort it out.
         </p>

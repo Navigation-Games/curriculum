@@ -64,7 +64,7 @@ export default function Home(): React.ReactElement {
           <Link to="/kickstart" className={styles.secondaryLink}>
             <span className={styles.secondaryEmoji}>🗺️</span>
             <strong>Kickstart Orienteering</strong>
-            <span className={styles.secondaryDesc}>Training, a teaching kit and a map to bring orienteering to your school</span>
+            <span className={styles.secondaryDesc}>Training, a teaching kit and a map to bring orienteering to your school or camp</span>
           </Link>
           <Link to="/about/how-to-use-this-site" className={styles.secondaryLink}>
             <span className={styles.secondaryEmoji}>📖</span>

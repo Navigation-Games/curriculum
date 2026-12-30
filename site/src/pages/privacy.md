@@ -7,7 +7,7 @@ description: What the Navigation Games curriculum site and the Kickstart Oriente
 
 # Privacy notice: curriculum site and teacher course
 
-This covers the Navigation Games curriculum site (curriculum.navigationgames.org) and the Kickstart Orienteering teacher course on it. The course collects more than the rest of the site, because we need to know who is taking it and how it is going. The course is for teachers and school leaders, who are adults. It is not directed at children under 13. Last updated December 2026.
+This covers the Navigation Games curriculum site (curriculum.navigationgames.org) and the Kickstart Orienteering teacher course on it. The course collects more than the rest of the site, because we need to know who is taking it and how it is going. The course is for educators at schools and camps, who are adults. It is not directed at children under 13. Last updated December 2026.
 
 Our [main privacy notice](https://www.navigationgames.org/privacy) covers our website and our other tools.
 

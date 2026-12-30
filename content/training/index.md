@@ -1,7 +1,7 @@
 # Kickstart Orienteering Teacher Course
 
 ---
-tagline: Learn to teach orienteering at your school, with an AI tutor, a Navigation Games reviewer, and a cohort of other teachers
+tagline: Learn to teach orienteering at your school or camp, with an AI tutor, a Navigation Games reviewer, and a cohort of other educators
 status: prototype
 audio: training/welcome-course.mp3
 audio_caption: A welcome from Barb Bryant, president of Navigation Games (about 45 seconds)
@@ -9,13 +9,17 @@ audio_caption: A welcome from Barb Bryant, president of Navigation Games (about 
 
 ## Welcome
 
-This course gets you ready to teach orienteering to your own students. It's part of Kickstart Orienteering, Navigation Games' program for schools. Plan on 1 to 4 hours before your kit ships, depending on how much orienteering you've done and taught, spread over two or three weeks. Then come three more short units while you teach, mostly reflections on how your classes went. With the two consultations and the class you teach, that comes to about 7 to 10 contact hours.
+This course gets you ready to teach orienteering to your own students or campers. It's part of Kickstart Orienteering, Navigation Games' program for schools and camps. Plan on 1 to 4 hours before your kit ships, depending on how much orienteering you've done and taught, spread over two or three weeks. Then come three more short units while you teach, mostly reflections on how your classes went. With the two consultations and the class you teach, that comes to about 7 to 10 contact hours.
 
 **If you've taught orienteering before**, this is a good refresher, and it can take you further than the first time. Each unit says what you can skip, and the tutor checks with one question. Use the time you save to go deeper: the tutor can help you look back at how a unit you taught actually went and design the next version. If theory interests you, it can help you connect your teaching to a framework your school uses, or put your own philosophy of experiential teaching into words. For PD credit, give whoever approves your professional development hours our [one-page course description](/pd-credit/).
 
+:::note[At a camp?]
+The course is written with schools in mind. Where camps differ, look for a box like this one, and tell the tutor in Unit 1 that you're at a camp so it can fit the later units to you.
+:::
+
 ## Getting in
 
-The course is for teachers and school leaders taking part in Kickstart Orienteering. When you're enrolled, we email you. After that, open any unit and sign in with the email address we have for you, either with Google or with a link we email you. You only sign in once, and the tutor on the page uses the same sign-in. If you'd like to take part, see [Kickstart Orienteering](/kickstart/) and apply there. If you've applied and haven't heard from us, write to admin@navigationgames.org.
+The course is for educators at schools and camps taking part in Kickstart Orienteering. When you're enrolled, we email you. After that, open any unit and sign in with the email address we have for you, either with Google or with a link we email you. You only sign in once, and the tutor on the page uses the same sign-in. If you'd like to take part, see [Kickstart Orienteering](/kickstart/) and apply there. If you've applied and haven't heard from us, write to admin@navigationgames.org.
 
 We open the units one at a time, so a later unit may say it will be available soon.
 
@@ -31,7 +35,7 @@ When the tutor writes up your finished piece, Navigation Games staff read it and
 
 ## Your cohort
 
-Teachers who start the course around the same time go through it together as a cohort. You'll post a short introduction, swap unit plans with a partner for feedback, and join one live Q&A on Google Meet. If nobody else is starting when you are, a Navigation Games staff member will be your partner instead, and you can join the next cohort's Q&A.
+Educators who start the course around the same time go through it together as a cohort. You'll post a short introduction, swap unit plans with a partner for feedback, and join one live Q&A on Google Meet. If nobody else is starting when you are, a Navigation Games staff member will be your partner instead, and you can join the next cohort's Q&A.
 
 ## Prototype notes
 

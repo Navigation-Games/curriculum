@@ -14,6 +14,10 @@ If you've designed courses on orienteering maps before, skip "Reading the map" a
 
 Do this unit when your map arrives, or when the mapper sends you a draft to check. If you don't have a map yet, keep teaching the kit activities, which don't need one, and come back here later.
 
+:::note[At a camp?]
+Think about which areas of camp are out of bounds (waterfront, roads, ranges, cabins) and mark them before you design a course.
+:::
+
 **Checking the draft.** If you're the Eyes on the Ground for your map, the mapper will send you a draft and some questions. Walk the area with the draft in your hand, and turn it so it matches what's in front of you. Look for anything missing, anything that has changed (a new fence, a removed play structure), and anything students couldn't recognize. Mark it on a printout or a photo and send it back. That walk is also the best preparation for designing courses, because you'll see your grounds the way the map shows them.
 
 **Reading the map.** School orienteering maps use the sprint map symbols (ISSprOM): buildings are dark gray, paved areas are light brown, open grass is yellow, and black shows fences, walls, paths and other built features. Olive green marks areas that are always out of bounds, such as private gardens, and purple is for course markings. [Map Symbols](/lessons/school/grade-3-5/lesson-4/) and [Map Discussion](/activities/core/map-discussion/) show how students learn them. The [Maps](/reference/equipment/maps/) page explains printing and course drawing.
@@ -51,6 +55,8 @@ Where are you with it: checking a draft for the mapper, or ready to design a cou
 Your job in this unit is to help the teacher check their map (if it's a draft) and design one first course on it that their students can succeed at. Use the teacher's unit plan, if you have it, to see which class the course is for.
 
 Short way: if the teacher has designed courses on orienteering maps before, ask the check question: "When you place checkpoints for beginners, what do you look for?" If the answer covers features students can recognize on the map and the ground, inside the boundary, ask for the whole course at once instead of one or two checkpoints at a time, then check it against the rubric.
+
+At a camp (the learner profile's Setting line): the course is for a session and an age group. Ask about camp hazards and places campers may not go, such as water, roads, ranges and cabins.
 
 1. Find out where they are: a draft to check, a finished map, or no map yet. If no map yet, say that's fine, suggest kit activities from their plan in the meantime, and offer to help with anything else about the map (for example, how to answer the mapper's questions). Then stop.
 2. Draft to check: suggest they walk the area with the draft turned to match the ground, and ask what they've found so far. Help them describe changes clearly for the mapper ("the bench by the east door is gone"). Don't guess at what the mapper wants beyond that; Navigation Games and the mapper answer those questions.
