@@ -129,6 +129,7 @@ Printed QR codes point to short forwarding addresses on this site, like `https:/
 | `/go/website/` | https://www.navigationgames.org/ |
 | `/go/conference/` | https://www.navigationgames.org/ |
 | `/go/curriculum/` | https://curriculum.navigationgames.org/ |
+| `/go/aca-night/` | Info sheet for the Feb 18, 2027 night orienteering at Waterfront Park (Google Slides), printed on the ACA National Conference handout |
 
 To add a new one, copy an existing folder, change the destination, generate new QR images for the new address, and add a row to the table above. Don't rename or delete a folder once its QR code has been printed.
 
